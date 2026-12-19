@@ -662,3 +662,9 @@ Added a 25-second trailer to the README, made with the
 The grouped dependency bump (PR #22) failed lint on every OS: 72 errors, all
 Markdown formatting new in Biome 2.6. Excluded `**/*.md` in `biome.json`
 rather than reformat the vault. See [[tooling]].
+
+## [2026-12-19] fix | vite 8.4.4 and ws 8.23.4, for two advisories
+
+`npm audit` flagged vite up to 8.3.6 (critical: remote code execution through a
+network-exposed dev server, which is how this project is run) and ws up to
+8.22.2 (high: memory exhaustion). Audit is clean after the bump.
