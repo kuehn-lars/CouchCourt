@@ -216,6 +216,10 @@ committed trace. The exclusion is scoped to `*.json`, **not** the whole
 directory: an earlier broad exclusion also silenced `fixtures.test.ts`, which
 lives there, leaving it typechecked but never linted.
 
+`**/*.md` is excluded too. Biome 2.6 started formatting Markdown, which failed
+`npm run check` on 72 vault and README files in a routine dependency bump.
+Markdown here is hand-wrapped prose; `vault:check` is what guards it.
+
 ## `scripts/check-vault.mjs`
 
 Guards the vault against its only real failure mode: silent rot. Rules,

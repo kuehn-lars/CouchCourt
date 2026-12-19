@@ -1,6 +1,6 @@
 ---
 title: Project log
-updated: 2026-09-27
+updated: 2026-12-19
 tags: [meta]
 status: current
 ---
@@ -656,3 +656,9 @@ tuning is against a simulated human.
 
 Added a 25-second trailer to the README, made with the
 [brag](https://github.com/latent-spaces/brag) skill.
+
+## [2026-12-19] fix | Biome 2.6 formats Markdown, so Markdown is excluded
+
+The grouped dependency bump (PR #22) failed lint on every OS: 72 errors, all
+Markdown formatting new in Biome 2.6. Excluded `**/*.md` in `biome.json`
+rather than reformat the vault. See [[tooling]].
